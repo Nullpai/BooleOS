@@ -1,0 +1,4 @@
+set PATH=C:\TC\TC;%PATH%
+tcc -ITC\TC\INCLUDE -LTC\TC\LIB -ms -eBOOLEOS.EXE init\main.c DRV.OBJ
+BOOLEOS
+
